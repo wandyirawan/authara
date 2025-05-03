@@ -1,0 +1,63 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Byte-compiled / cache
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Editor files
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Django specific
+*.sqlite3
+*.log
+db.sqlite3
+media/
+staticfiles/
+
+# uv and pip
+uv.lock.backup
+
+# Docker
+*.tar
+*.log
+docker-compose.override.yml
+
+# Pytest / coverage
+htmlcov/
+.coverage
+.tox/
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Migrations (optional, during development)
+**/migrations/*.pyc
+**/migrations/__pycache__/
+
